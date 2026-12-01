@@ -1,1 +1,749 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Aman Bakore | Founder &amp; AI Automation</title><style>*{margin:0;padding:0;box-sizing:border-box}body{background:#0a0a0f;color:#e4e4e7;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:2rem;line-height:1.6}.container{max-width:680px;width:100%;text-align:center}.badge{display:inline-block;padding:0.4rem 1rem;border-radius:9999px;background:rgba(99,102,241,0.12);border:1px solid rgba(99,102,241,0.35);color:#818cf8;font-size:0.85rem;font-weight:500;letter-spacing:0.05em;text-transform:uppercase;margin-bottom:1.5rem}h1{font-size:3rem;font-weight:700;letter-spacing:-0.03em;color:#ffffff;margin-bottom:0.75rem}.subtitle{font-size:1.25rem;color:#a1a1aa;margin-bottom:2rem}.highlight{color:#c7d2fe;font-weight:500}.card{background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.08);border-radius:16px;padding:2rem;margin-bottom:2rem}.card p{color:#a1a1aa;font-size:1.05rem}.footer{font-size:0.875rem;color:#52525b}</style></head><body><main class="container"><span class="badge">Coming Soon</span><h1>Aman Bakore</h1><p class="subtitle">Founder, <span class="highlight">Bakore Dynamics</span> &amp; <span class="highlight">The Agentic Factory</span></p><div class="card"><p>Building next-generation autonomous systems and intelligent workflows at our AI Automation Agency. Our new portfolio and digital home is launching soon.</p></div><p class="footer">&copy; 2025 Aman Bakore. All rights reserved.</p></main></body></html>
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Aman Bakore is an independent founder building intelligent products, autonomous systems, and AI-powered workflows."
+    />
+    <meta name="theme-color" content="#10110f" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>Aman Bakore — Founder &amp; Builder</title>
+    <style>
+      :root {
+        color-scheme: dark;
+        --ink: #f0f0e9;
+        --muted: #a4a69e;
+        --subtle: #73766e;
+        --background: #10110f;
+        --surface: #181a17;
+        --line: #2b2e29;
+        --accent: #c5f36b;
+        --accent-ink: #18200d;
+        --content-width: 1120px;
+      }
+
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+        scroll-padding-top: 6rem;
+      }
+
+      body {
+        margin: 0;
+        background:
+          radial-gradient(ellipse at 82% 4%, rgb(197 243 107 / 7%), transparent 29rem),
+          var(--background);
+        color: var(--ink);
+        font-family:
+          Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+          sans-serif;
+        font-size: 16px;
+        line-height: 1.65;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+
+      a:focus-visible {
+        outline: 2px solid var(--accent);
+        outline-offset: 5px;
+      }
+
+      .shell {
+        width: min(var(--content-width), calc(100% - 3rem));
+        margin-inline: auto;
+      }
+
+      .site-header {
+        position: sticky;
+        z-index: 5;
+        top: 0;
+        border-bottom: 1px solid rgb(255 255 255 / 6%);
+        background: rgb(16 17 15 / 82%);
+        backdrop-filter: blur(16px);
+      }
+
+      .nav {
+        display: flex;
+        min-height: 76px;
+        align-items: center;
+        justify-content: space-between;
+      }
+
+      .wordmark {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.75rem;
+        font-size: 0.95rem;
+        font-weight: 650;
+        letter-spacing: -0.03em;
+      }
+
+      .monogram {
+        display: grid;
+        width: 36px;
+        height: 36px;
+        place-items: center;
+        border: 1px solid rgb(197 243 107 / 45%);
+        border-radius: 11px;
+        color: var(--accent);
+        font-size: 0.75rem;
+        letter-spacing: -0.04em;
+      }
+
+      .nav-links {
+        display: flex;
+        align-items: center;
+        gap: clamp(1.25rem, 3vw, 2.5rem);
+        color: var(--muted);
+        font-size: 0.85rem;
+      }
+
+      .nav-links a {
+        transition: color 160ms ease;
+      }
+
+      .nav-links a:hover {
+        color: var(--ink);
+      }
+
+      .nav-links .nav-contact {
+        padding: 0.6rem 1rem;
+        border: 1px solid var(--line);
+        border-radius: 999px;
+        color: var(--ink);
+      }
+
+      .hero {
+        display: grid;
+        min-height: 650px;
+        grid-template-columns: minmax(0, 1.2fr) minmax(280px, 0.8fr);
+        align-items: center;
+        gap: clamp(3rem, 9vw, 8rem);
+        padding-block: 6.5rem 7rem;
+      }
+
+      .eyebrow {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.65rem;
+        margin: 0 0 1.5rem;
+        color: var(--accent);
+        font-size: 0.76rem;
+        font-weight: 650;
+        letter-spacing: 0.11em;
+        text-transform: uppercase;
+      }
+
+      .eyebrow::before {
+        width: 7px;
+        height: 7px;
+        border-radius: 50%;
+        background: var(--accent);
+        content: "";
+        box-shadow: 0 0 14px rgb(197 243 107 / 65%);
+      }
+
+      h1,
+      h2,
+      h3,
+      p {
+        margin-top: 0;
+      }
+
+      h1 {
+        max-width: 760px;
+        margin-bottom: 1.5rem;
+        font-size: clamp(3.5rem, 8.5vw, 7.25rem);
+        font-weight: 560;
+        letter-spacing: -0.085em;
+        line-height: 0.98;
+      }
+
+      h1 span {
+        color: var(--accent);
+      }
+
+      .hero-copy {
+        max-width: 590px;
+        margin-bottom: 2rem;
+        color: var(--muted);
+        font-size: clamp(1.05rem, 1.8vw, 1.22rem);
+        line-height: 1.75;
+      }
+
+      .hero-copy strong {
+        color: var(--ink);
+        font-weight: 550;
+      }
+
+      .actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.8rem;
+      }
+
+      .button {
+        display: inline-flex;
+        min-height: 48px;
+        align-items: center;
+        justify-content: center;
+        gap: 0.55rem;
+        padding: 0.7rem 1.2rem;
+        border: 1px solid var(--line);
+        border-radius: 999px;
+        font-size: 0.9rem;
+        font-weight: 600;
+        transition:
+          transform 160ms ease,
+          background 160ms ease,
+          border-color 160ms ease;
+      }
+
+      .button:hover {
+        transform: translateY(-2px);
+      }
+
+      .button-primary {
+        border-color: var(--accent);
+        background: var(--accent);
+        color: var(--accent-ink);
+      }
+
+      .button-primary:hover {
+        border-color: #d3ff82;
+        background: #d3ff82;
+      }
+
+      .button-secondary:hover {
+        border-color: #565a50;
+        background: var(--surface);
+      }
+
+      .arrow {
+        font-size: 1.05em;
+        line-height: 1;
+      }
+
+      .focus-card {
+        position: relative;
+        overflow: hidden;
+        min-height: 360px;
+        padding: 2rem;
+        border: 1px solid var(--line);
+        border-radius: 24px;
+        background:
+          linear-gradient(145deg, rgb(197 243 107 / 9%), transparent 55%),
+          var(--surface);
+      }
+
+      .focus-card::after {
+        position: absolute;
+        top: 45px;
+        right: -80px;
+        width: 255px;
+        height: 255px;
+        border: 1px solid rgb(197 243 107 / 16%);
+        border-radius: 50%;
+        content: "";
+        box-shadow:
+          0 0 0 28px rgb(197 243 107 / 3%),
+          0 0 0 58px rgb(197 243 107 / 2%);
+      }
+
+      .card-kicker {
+        position: relative;
+        z-index: 1;
+        margin-bottom: 4.5rem;
+        color: var(--subtle);
+        font-size: 0.76rem;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+      }
+
+      .focus-card h2 {
+        position: relative;
+        z-index: 1;
+        max-width: 280px;
+        margin-bottom: 1rem;
+        font-size: 2rem;
+        font-weight: 560;
+        letter-spacing: -0.055em;
+        line-height: 1.15;
+      }
+
+      .focus-card > p:last-child {
+        position: relative;
+        z-index: 1;
+        max-width: 275px;
+        margin-bottom: 0;
+        color: var(--muted);
+        font-size: 0.92rem;
+      }
+
+      .section {
+        padding-block: 6rem;
+        border-top: 1px solid var(--line);
+      }
+
+      .section-heading {
+        display: grid;
+        grid-template-columns: 0.75fr 1.25fr;
+        gap: 2rem;
+        margin-bottom: 3rem;
+      }
+
+      .section-label {
+        margin: 0.55rem 0 0;
+        color: var(--accent);
+        font-size: 0.75rem;
+        font-weight: 650;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+      }
+
+      .section-heading h2 {
+        max-width: 680px;
+        margin-bottom: 0;
+        font-size: clamp(2rem, 4.5vw, 3.75rem);
+        font-weight: 530;
+        letter-spacing: -0.065em;
+        line-height: 1.12;
+      }
+
+      .about-copy {
+        max-width: 710px;
+        margin-left: auto;
+        color: var(--muted);
+        font-size: 1.06rem;
+      }
+
+      .about-copy p:last-child {
+        margin-bottom: 0;
+      }
+
+      .brand-list {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 1rem;
+        margin-top: 2rem;
+      }
+
+      .brand-item {
+        padding: 1.3rem 1.4rem;
+        border: 1px solid var(--line);
+        border-radius: 14px;
+        background: rgb(255 255 255 / 2%);
+      }
+
+      .brand-item span {
+        display: block;
+        margin-bottom: 0.3rem;
+        color: var(--subtle);
+        font-size: 0.73rem;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+      }
+
+      .brand-item strong {
+        font-size: 1rem;
+        font-weight: 580;
+      }
+
+      .projects {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 1rem;
+      }
+
+      .project-card {
+        display: flex;
+        min-height: 290px;
+        flex-direction: column;
+        justify-content: space-between;
+        padding: clamp(1.5rem, 4vw, 2.25rem);
+        border: 1px solid var(--line);
+        border-radius: 20px;
+        background: var(--surface);
+        transition:
+          transform 180ms ease,
+          border-color 180ms ease;
+      }
+
+      .project-card:hover {
+        transform: translateY(-4px);
+        border-color: #55594e;
+      }
+
+      .project-topline {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 1rem;
+        color: var(--subtle);
+        font-size: 0.75rem;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+      }
+
+      .project-icon {
+        display: grid;
+        width: 42px;
+        height: 42px;
+        place-items: center;
+        border: 1px solid rgb(197 243 107 / 24%);
+        border-radius: 13px;
+        color: var(--accent);
+        font-size: 1.15rem;
+      }
+
+      .project-card h3 {
+        margin: 2rem 0 0.5rem;
+        font-size: 1.65rem;
+        font-weight: 560;
+        letter-spacing: -0.045em;
+      }
+
+      .project-card p {
+        max-width: 390px;
+        margin-bottom: 0;
+        color: var(--muted);
+      }
+
+      .project-link {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.55rem;
+        margin-top: 1.5rem;
+        color: var(--accent);
+        font-size: 0.87rem;
+        font-weight: 600;
+      }
+
+      .contact {
+        display: grid;
+        grid-template-columns: 1fr auto;
+        align-items: end;
+        gap: 2rem;
+        padding: clamp(2rem, 6vw, 4rem);
+        border: 1px solid rgb(197 243 107 / 20%);
+        border-radius: 24px;
+        background:
+          radial-gradient(ellipse at 90% 10%, rgb(197 243 107 / 11%), transparent 24rem),
+          var(--surface);
+      }
+
+      .contact .section-label {
+        margin: 0 0 1rem;
+      }
+
+      .contact h2 {
+        max-width: 600px;
+        margin-bottom: 0.8rem;
+        font-size: clamp(2.2rem, 5vw, 4rem);
+        font-weight: 530;
+        letter-spacing: -0.07em;
+        line-height: 1.08;
+      }
+
+      .contact-copy {
+        max-width: 480px;
+        margin-bottom: 0;
+        color: var(--muted);
+      }
+
+      .site-footer {
+        display: flex;
+        min-height: 95px;
+        align-items: center;
+        justify-content: space-between;
+        gap: 1rem;
+        margin-top: 5rem;
+        border-top: 1px solid var(--line);
+        color: var(--subtle);
+        font-size: 0.82rem;
+      }
+
+      .footer-link {
+        color: var(--muted);
+      }
+
+      .footer-link:hover {
+        color: var(--accent);
+      }
+
+      @media (max-width: 760px) {
+        .hero {
+          min-height: auto;
+          grid-template-columns: 1fr;
+          gap: 3rem;
+          padding-block: 5rem;
+        }
+
+        .focus-card {
+          min-height: 300px;
+        }
+
+        .card-kicker {
+          margin-bottom: 3.5rem;
+        }
+
+        .section {
+          padding-block: 4.5rem;
+        }
+
+        .section-heading {
+          grid-template-columns: 1fr;
+          gap: 1rem;
+          margin-bottom: 2rem;
+        }
+
+        .about-copy {
+          margin-left: 0;
+        }
+
+        .contact {
+          grid-template-columns: 1fr;
+          align-items: start;
+        }
+      }
+
+      @media (max-width: 520px) {
+        .shell {
+          width: min(var(--content-width), calc(100% - 2rem));
+        }
+
+        .nav {
+          min-height: 68px;
+        }
+
+        .wordmark {
+          gap: 0.55rem;
+          font-size: 0.88rem;
+        }
+
+        .monogram {
+          width: 33px;
+          height: 33px;
+        }
+
+        .nav-links {
+          gap: 1rem;
+          font-size: 0.8rem;
+        }
+
+        .nav-links .nav-contact {
+          padding: 0.48rem 0.75rem;
+        }
+
+        .hero {
+          padding-block: 4rem;
+        }
+
+        h1 {
+          font-size: clamp(3.4rem, 16vw, 5rem);
+        }
+
+        .brand-list,
+        .projects {
+          grid-template-columns: 1fr;
+        }
+
+        .project-card {
+          min-height: 260px;
+        }
+
+        .site-footer {
+          align-items: flex-start;
+          flex-direction: column;
+          justify-content: center;
+          padding-block: 1.5rem;
+        }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        *,
+        *::before,
+        *::after {
+          scroll-behavior: auto !important;
+          transition-duration: 0.01ms !important;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav shell" aria-label="Main navigation">
+        <a class="wordmark" href="#home" aria-label="Aman Bakore, home">
+          <span class="monogram" aria-hidden="true">AB</span>
+          <span>Aman Bakore</span>
+        </a>
+        <div class="nav-links">
+          <a href="#about">About</a>
+          <a href="#work">Work</a>
+          <a class="nav-contact" href="#contact">Let's talk <span aria-hidden="true">↗</span></a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero shell" id="home" aria-labelledby="hero-title">
+        <div>
+          <p class="eyebrow">Founder · Independent builder</p>
+          <h1 id="hero-title">Aman<br /><span>Bakore.</span></h1>
+          <p class="hero-copy">
+            I build <strong>intelligent products, autonomous systems, and AI-powered
+            workflows</strong> for a world that moves forward.
+          </p>
+          <div class="actions">
+            <a class="button button-primary" href="#work">
+              Explore my work <span class="arrow" aria-hidden="true">↘</span>
+            </a>
+            <a
+              class="button button-secondary"
+              href="https://github.com/amanbabca2024"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              GitHub <span class="arrow" aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </div>
+
+        <aside class="focus-card" aria-label="Current focus">
+          <p class="card-kicker">The bigger picture</p>
+          <h2>Make the complex feel effortless.</h2>
+          <p>
+            Exploring the intersection of AI, automation, and useful technology—turning
+            ambitious ideas into thoughtful experiences.
+          </p>
+        </aside>
+      </section>
+
+      <section class="section" id="about" aria-labelledby="about-title">
+        <div class="shell">
+          <div class="section-heading">
+            <p class="section-label">A little about me</p>
+            <h2 id="about-title">Curiosity first.<br />Build with purpose.</h2>
+          </div>
+          <div class="about-copy">
+            <p>
+              I'm Aman, a founder focused on what technology can make possible. My work
+              centers on building next-generation autonomous systems and intelligent
+              workflows, with a belief that the best tools make ambitious things easier
+              to do.
+            </p>
+            <p>
+              I bring that mindset to <strong>Bakore Dynamics</strong> and
+              <strong>The Agentic Factory</strong>—building toward a more capable,
+              thoughtful future.
+            </p>
+            <div class="brand-list" aria-label="Organizations">
+              <div class="brand-item">
+                <span>Founder</span>
+                <strong>Bakore Dynamics</strong>
+              </div>
+              <div class="brand-item">
+                <span>Building</span>
+                <strong>The Agentic Factory</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="work" aria-labelledby="work-title">
+        <div class="shell">
+          <div class="section-heading">
+            <p class="section-label">Selected projects</p>
+            <h2 id="work-title">A few things<br />I've been building.</h2>
+          </div>
+          <div class="projects">
+            <article class="project-card">
+              <div>
+                <div class="project-topline">
+                  <span>Project · GitHub</span>
+                  <span class="project-icon" aria-hidden="true">⌘</span>
+                </div>
+                <h3>AegisRouter</h3>
+                <p>Explore the project, its code, and latest updates on GitHub.</p>
+              </div>
+              <a
+                class="project-link"
+                href="https://github.com/amanbabca2024/aegisrouter"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                View on GitHub <span aria-hidden="true">↗</span>
+              </a>
+            </article>
+            <article class="project-card">
+              <div>
+                <div class="project-topline">
+                  <span>Web application · GitHub</span>
+                  <span class="project-icon" aria-hidden="true">✳</span>
+                </div>
+                <h3>DWSTS</h3>
+                <p>
+                  A department-wise student platform for managing students, faculty,
+                  courses, and departments.
+                </p>
+              </div>
+              <a
+                class="project-link"
+                href="https://github.com/amanbabca2024/DWSTS"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                View on GitHub <span aria-hidden="true">↗</span>
+              </a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section shell" id="contact" aria-labelledby="contact-title">
+        <div class="contact">
+          <div>
+            <p class="section-label">Have an idea?</p>
+            <h2 id="contact-title">Let's build something meaningful.</h2>
+            <p class="contact-copy">
+              I'm always interested in ambitious ideas and thoughtful conversations.
+              Find me on GitHub and let's start there.
+            </p>
+          </div>
+          <a
+            class="button button-primary"
+            href="https://github.com/amanbabca2024"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Connect on GitHub <span class="arrow" aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer shell">
+      <span>© 2026 Aman Bakore. Built with intention.</span>
+      <a
+        class="footer-link"
+        href="https://github.com/amanbabca2024"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        GitHub <span aria-hidden="true">↗</span>
+      </a>
+    </footer>
+  </body>
+</html>
