@@ -5,17 +5,27 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="Aman Bakore is an independent founder building intelligent products, autonomous systems, and AI-powered workflows."
+      content="Aman Bakore is the founder of Bakore Dynamics and is building The Agentic Factory. Explore the Shortlist prototype and selected software projects."
     />
     <meta name="theme-color" content="#10110f" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <title>Aman Bakore — Founder &amp; Builder</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="canonical" href="https://amanbakore.me/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://amanbakore.me/" />
+    <meta property="og:title" content="Aman Bakore | Founder of Bakore Dynamics" />
+    <meta property="og:description" content="The Agentic Factory, the Shortlist prototype, and selected software projects." />
+    <meta property="og:image" content="https://amanbakore.me/social-preview.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Aman Bakore, founder of Bakore Dynamics, building The Agentic Factory." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <title>Aman Bakore | Founder of Bakore Dynamics</title>
     <style>
       :root {
         color-scheme: dark;
         --ink: #f0f0e9;
         --muted: #a4a69e;
-        --subtle: #73766e;
+        --subtle: #989d90;
         --background: #10110f;
         --surface: #181a17;
         --line: #2b2e29;
@@ -100,6 +110,8 @@
         font-size: 0.75rem;
         letter-spacing: -0.04em;
       }
+
+      .monogram::before { content: "AB"; }
 
       .nav-links {
         display: flex;
@@ -485,7 +497,7 @@
       @media (max-width: 760px) {
         .hero {
           min-height: auto;
-          grid-template-columns: 1fr;
+          grid-template-columns: minmax(0, 1fr);
           gap: 3rem;
           padding-block: 5rem;
         }
@@ -503,7 +515,7 @@
         }
 
         .section-heading {
-          grid-template-columns: 1fr;
+          grid-template-columns: minmax(0, 1fr);
           gap: 1rem;
           margin-bottom: 2rem;
         }
@@ -513,7 +525,7 @@
         }
 
         .contact {
-          grid-template-columns: 1fr;
+          grid-template-columns: minmax(0, 1fr);
           align-items: start;
         }
       }
@@ -551,12 +563,12 @@
         }
 
         h1 {
-          font-size: clamp(3.4rem, 16vw, 5rem);
+          font-size: clamp(3.1rem, 15vw, 5rem);
         }
 
         .brand-list,
         .projects {
-          grid-template-columns: 1fr;
+          grid-template-columns: minmax(0, 1fr);
         }
 
         .project-card {
@@ -579,13 +591,48 @@
           transition-duration: 0.01ms !important;
         }
       }
+      .skip-link { position: fixed; z-index: 20; top: .75rem; left: .75rem; padding: .7rem 1rem; border-radius: .5rem; background: var(--accent); color: var(--accent-ink); transform: translateY(-200%); }
+      .skip-link:focus { transform: none; }
+      button:focus-visible, input:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+      .hero > *, .contact > *, .project-card { min-width: 0; }
+      .hero-copy, .contact-copy { overflow-wrap: anywhere; }
+      .flagship { grid-column: 1 / -1; min-width: 0; border-color: #48573a; }
+      .flagship:hover { transform: none; border-color: #5d714a; }
+      .flagship > p { max-width: 72ch; }
+      .flagship h3 { margin-top: 1rem; font-size: clamp(1.8rem, 5vw, 2.7rem); line-height: 1.12; }
+      .stage { padding: .28rem .6rem; border: 1px solid #596648; border-radius: 999px; color: var(--accent); white-space: nowrap; }
+      .workflow { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: .6rem; margin: 1.4rem 0; padding-left: 1.65rem; color: var(--ink); }
+      .workflow li { padding: .22rem .5rem .22rem .05rem; }
+      .workflow li::marker { color: var(--accent); font-variant-numeric: tabular-nums; }
+      .flagship .proof { padding-left: .8rem; border-left: 2px solid #718553; }
+      .demo { margin-top: 1.8rem; padding: clamp(1rem, 3vw, 1.7rem); border: 1px solid #44493e; border-radius: 14px; background: #121511; }
+      .demo h4, .demo h5 { margin: .3rem 0 .55rem; font-size: clamp(1.15rem, 3vw, 1.45rem); line-height: 1.3; }
+      .demo p { max-width: 70ch; }
+      .demo fieldset { margin: 1rem 0; padding: 0; border: 0; }
+      .demo legend { padding: 0; margin: 0 0 .45rem; font-weight: 600; }
+      .demo label { display: inline-flex; min-height: 44px; gap: .5rem; align-items: center; padding-right: 1.3rem; }
+      .demo input { accent-color: var(--accent); }
+      button.button { font-family: inherit; cursor: pointer; }
+      button.button-secondary { background: var(--surface); color: var(--ink); }
+      button.button:disabled { opacity: .55; cursor: default; transform: none; }
+      .demo .demo-status:not(:empty), .demo-result { margin-top: 1rem; }
+      .demo-result { border-top: 1px solid var(--line); padding-top: .9rem; }
+      @media (max-width: 650px) {
+        .workflow { grid-template-columns: 1fr 1fr; }
+        .flagship .project-topline { flex-wrap: wrap; }
+      }
+      @media (max-width: 380px) {
+        .wordmark span:last-child { display: none; }
+        .nav-links { gap: .75rem; }
+      }
     </style>
   </head>
   <body>
+    <a class="skip-link" href="#main">Skip to main content</a>
     <header class="site-header">
       <nav class="nav shell" aria-label="Main navigation">
         <a class="wordmark" href="#home" aria-label="Aman Bakore, home">
-          <span class="monogram" aria-hidden="true">AB</span>
+          <span class="monogram" aria-hidden="true"></span>
           <span>Aman Bakore</span>
         </a>
         <div class="nav-links">
@@ -596,18 +643,17 @@
       </nav>
     </header>
 
-    <main>
+    <main id="main" tabindex="-1">
       <section class="hero shell" id="home" aria-labelledby="hero-title">
         <div>
           <p class="eyebrow">Founder · Independent builder</p>
           <h1 id="hero-title">Aman<br /><span>Bakore.</span></h1>
           <p class="hero-copy">
-            I build <strong>intelligent products, autonomous systems, and AI-powered
-            workflows</strong> for a world that moves forward.
+            I’m building <strong>The Agentic Factory</strong>, a platform for creating and testing specialized AI agents for business workflows.
           </p>
           <div class="actions">
-            <a class="button button-primary" href="#work">
-              Explore my work <span class="arrow" aria-hidden="true">↘</span>
+            <a class="button button-primary" href="#shortlist-demo">
+              See the Shortlist demo <span class="arrow" aria-hidden="true">↘</span>
             </a>
             <a
               class="button button-secondary"
@@ -615,18 +661,15 @@
               target="_blank"
               rel="noopener noreferrer"
             >
-              GitHub <span class="arrow" aria-hidden="true">↗</span>
+              View GitHub <span class="arrow" aria-hidden="true">↗</span>
             </a>
           </div>
         </div>
 
         <aside class="focus-card" aria-label="Current focus">
-          <p class="card-kicker">The bigger picture</p>
-          <h2>Make the complex feel effortless.</h2>
-          <p>
-            Exploring the intersection of AI, automation, and useful technology—turning
-            ambitious ideas into thoughtful experiences.
-          </p>
+          <p class="card-kicker">What’s working now</p>
+          <h2>100 résumés.<br />One test batch.</h2>
+          <p>Shortlist ranked 100 synthetic résumés in one run. Changing the criteria changed which file ranked first.</p>
         </aside>
       </section>
 
@@ -637,17 +680,8 @@
             <h2 id="about-title">Curiosity first.<br />Build with purpose.</h2>
           </div>
           <div class="about-copy">
-            <p>
-              I'm Aman, a founder focused on what technology can make possible. My work
-              centers on building next-generation autonomous systems and intelligent
-              workflows, with a belief that the best tools make ambitious things easier
-              to do.
-            </p>
-            <p>
-              I bring that mindset to <strong>Bakore Dynamics</strong> and
-              <strong>The Agentic Factory</strong>—building toward a more capable,
-              thoughtful future.
-            </p>
+            <p>I’m a third-year BCA student and founder of Bakore Dynamics. I build and test software that solves practical problems.</p>
+            <p>I’m starting with workflows where people need to check the result before acting. In Shortlist, reviewers can see the résumé excerpts behind each match rather than having to trust a score on its own.</p>
             <div class="brand-list" aria-label="Organizations">
               <div class="brand-item">
                 <span>Founder</span>
@@ -669,14 +703,50 @@
             <h2 id="work-title">A few things<br />I've been building.</h2>
           </div>
           <div class="projects">
+            <article class="project-card flagship" aria-labelledby="factory-title">
+              <div class="project-topline"><span>Bakore Dynamics · Flagship project</span><span class="stage">Working prototype</span></div>
+              <h3 id="factory-title">The Agentic Factory</h3>
+              <p>Teams spend time reviewing résumés by hand, and a score alone doesn’t explain why someone matched. Shortlist, our first working workflow, ranks files against job criteria and shows the supporting excerpts for a human to review.</p>
+              <ol class="workflow" aria-label="Shortlist workflow">
+                <li>Enter criteria</li><li>Review the plan</li><li>Approve the run</li><li>See ranking and evidence</li>
+              </ol>
+              <p class="proof"><strong>Verified test:</strong> Ranked 100 synthetic résumés in one batch. Changing the criteria changed the top-ranked file. We verified the evidence excerpts and CSV export.</p>
+
+              <section class="demo" id="shortlist-demo" aria-labelledby="demo-title" tabindex="-1">
+                <div class="demo-intro">
+                  <p class="section-label">Shortlist · Interactive walkthrough</p>
+                  <h4 id="demo-title">See what changes when the criteria change</h4>
+                  <p id="demo-limit">Fictional sample data. This walkthrough illustrates the tested workflow; it doesn’t upload or score résumés.</p>
+                </div>
+                <div id="demo-controls" hidden>
+                  <fieldset aria-describedby="demo-limit">
+                    <legend>1. Choose required skills</legend>
+                    <label><input type="radio" name="criteria" value="sql" checked /> Java + SQL</label>
+                    <label><input type="radio" name="criteria" value="git" /> Java + Git</label>
+                  </fieldset>
+                  <div class="actions demo-actions">
+                    <button type="button" class="button button-secondary" id="review-plan">2. Review plan</button>
+                    <button type="button" class="button button-primary" id="approve-plan" disabled>3. Approve and see result</button>
+                  </div>
+                  <p id="demo-status" class="demo-status" role="status"></p>
+                  <div class="demo-result" id="demo-result" hidden>
+                    <p class="section-label">Illustrative result</p>
+                    <h5 id="sample-name"></h5>
+                    <p id="sample-match"></p>
+                    <p id="sample-evidence"></p>
+                  </div>
+                </div>
+                <p id="demo-fallback">Example: Java + SQL puts the inventory-project profile first; Java + Git puts the API-project profile first. Enable JavaScript to step through the walkthrough.</p>
+              </section>
+            </article>
             <article class="project-card">
               <div>
                 <div class="project-topline">
-                  <span>Project · GitHub</span>
+                  <span>Repository · Early stage</span>
                   <span class="project-icon" aria-hidden="true">⌘</span>
                 </div>
                 <h3>AegisRouter</h3>
-                <p>Explore the project, its code, and latest updates on GitHub.</p>
+                <p>I’ve opened a repository for AegisRouter. It doesn’t yet document the problem it solves or contain a working implementation. You can see its current state on GitHub.</p>
               </div>
               <a
                 class="project-link"
@@ -694,10 +764,7 @@
                   <span class="project-icon" aria-hidden="true">✳</span>
                 </div>
                 <h3>DWSTS</h3>
-                <p>
-                  A department-wise student platform for managing students, faculty,
-                  courses, and departments.
-                </p>
+                <p>Keeping academic records organized across departments gets harder as a college grows. I built one web app to manage students, faculty, courses, and departments. You can inspect the project on GitHub.</p>
               </div>
               <a
                 class="project-link"
@@ -718,8 +785,7 @@
             <p class="section-label">Have an idea?</p>
             <h2 id="contact-title">Let's build something meaningful.</h2>
             <p class="contact-copy">
-              I'm always interested in ambitious ideas and thoughtful conversations.
-              Find me on GitHub and let's start there.
+              I’d like to hear from people who want to build together or have a repetitive business workflow worth fixing. For now, you can find me on GitHub.
             </p>
           </div>
           <a
@@ -745,5 +811,50 @@
         GitHub <span aria-hidden="true">↗</span>
       </a>
     </footer>
+    <script>
+      (() => {
+        const $ = id => document.getElementById(id);
+        const controls = $('demo-controls');
+        const approve = $('approve-plan');
+        const review = $('review-plan');
+        const result = $('demo-result');
+        const status = $('demo-status');
+        const profiles = {
+          sql: { title: 'Sample A · Inventory project', criteria: 'Java + SQL',
+                 evidence: 'Built a Java inventory application. Wrote SQL reports for stock levels.' },
+          git: { title: 'Sample B · API project', criteria: 'Java + Git',
+                 evidence: 'Built a Java API for a team project. Maintained Git branches and reviewed pull requests.' }
+        };
+        let pending = null;
+        const selected = () => controls.querySelector('input[name="criteria"]:checked').value;
+        controls.querySelector('fieldset').addEventListener('change', () => {
+          pending = null;
+          approve.disabled = true;
+          result.hidden = true;
+          status.textContent = 'Criteria changed. Review a new plan before approving.';
+        });
+        review.addEventListener('click', () => {
+          pending = selected();
+          result.hidden = true;
+          approve.disabled = false;
+          status.textContent = 'Plan ready: rank the fictional samples for ' + profiles[pending].criteria + '.';
+        });
+        approve.addEventListener('click', () => {
+          if (pending !== selected() || !pending) return;
+          const sample = profiles[pending];
+          pending = null;
+          approve.disabled = true;
+          $('sample-name').textContent = sample.title;
+          $('sample-match').textContent = 'Matched both criteria: ' + sample.criteria + '.';
+          $('sample-evidence').textContent = 'Evidence: “' + sample.evidence + '”';
+          result.hidden = false;
+          status.textContent = 'Approved. ' + sample.title + ' ranks first in this illustration.';
+          review.focus({preventScroll: true});
+        });
+        $('demo-fallback').hidden = true;
+        controls.hidden = false;
+      })();
+    </script>
   </body>
 </html>
+
