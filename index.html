@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="Aman Bakore is an independent founder building intelligent products, autonomous systems, and AI-powered workflows."
+      content="Aman Bakore founded Bakore Dynamics and is building The Agentic Factory. Try Shortlist or explore his software projects."
     />
     <meta name="theme-color" content="#10110f" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
@@ -579,6 +579,33 @@
           transition-duration: 0.01ms !important;
         }
       }
+
+      .featured-project {
+        grid-column: 1 / -1;
+        min-height: auto;
+        background: linear-gradient(135deg, rgb(197 243 107 / 8%), transparent 65%), var(--surface);
+      }
+
+      .featured-project p {
+        max-width: 60ch;
+      }
+
+      .focus-card > p:not(.card-kicker) {
+        position: relative;
+        z-index: 1;
+        color: var(--muted);
+      }
+
+      .focus-card .project-link {
+        position: relative;
+        z-index: 1;
+        margin-top: 0;
+      }
+
+      @media (max-width: 380px) {
+        .nav-links { gap: 0.55rem; }
+        .nav-links .nav-contact { padding-inline: 0.5rem; }
+      }
     </style>
   </head>
   <body>
@@ -591,7 +618,7 @@
         <div class="nav-links">
           <a href="#about">About</a>
           <a href="#work">Work</a>
-          <a class="nav-contact" href="#contact">Let's talk <span aria-hidden="true">↗</span></a>
+          <a class="nav-contact" href="#contact">Let's talk</a>
         </div>
       </nav>
     </header>
@@ -599,65 +626,36 @@
     <main>
       <section class="hero shell" id="home" aria-labelledby="hero-title">
         <div>
-          <p class="eyebrow">Founder · Independent builder</p>
+          <p class="eyebrow">Founder of Bakore Dynamics</p>
           <h1 id="hero-title">Aman<br /><span>Bakore.</span></h1>
           <p class="hero-copy">
-            I build <strong>intelligent products, autonomous systems, and AI-powered
-            workflows</strong> for a world that moves forward.
+            I’m building <strong>The Agentic Factory</strong>, a platform for creating AI agents
+            that teams can approve and whose results they can check. Our first working prototype
+            helps reviewers compare CVs against their criteria.
           </p>
           <div class="actions">
-            <a class="button button-primary" href="#work">
-              Explore my work <span class="arrow" aria-hidden="true">↘</span>
-            </a>
-            <a
-              class="button button-secondary"
-              href="https://github.com/amanbabca2024"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              GitHub <span class="arrow" aria-hidden="true">↗</span>
-            </a>
+            <a class="button button-primary" href="https://bakoredynamics.tech/pilot">Try Shortlist</a>
+            <a class="button button-secondary" href="#work">Explore my projects</a>
           </div>
         </div>
 
         <aside class="focus-card" aria-label="Current focus">
-          <p class="card-kicker">The bigger picture</p>
-          <h2>Make the complex feel effortless.</h2>
-          <p>
-            Exploring the intersection of AI, automation, and useful technology—turning
-            ambitious ideas into thoughtful experiences.
-          </p>
+          <p class="card-kicker">What I’m building now</p>
+          <h2>The Agentic Factory</h2>
+          <p>The goal is to let a team describe a repeated task, review the agent’s plan, and trace each result back to the source.</p>
+          <a class="project-link" href="https://bakoredynamics.tech/">Visit Bakore Dynamics</a>
         </aside>
       </section>
 
       <section class="section" id="about" aria-labelledby="about-title">
         <div class="shell">
           <div class="section-heading">
-            <p class="section-label">A little about me</p>
-            <h2 id="about-title">Curiosity first.<br />Build with purpose.</h2>
+            <p class="section-label">About</p>
+            <h2 id="about-title">From business workflows to specialized agents.</h2>
           </div>
           <div class="about-copy">
-            <p>
-              I'm Aman, a founder focused on what technology can make possible. My work
-              centers on building next-generation autonomous systems and intelligent
-              workflows, with a belief that the best tools make ambitious things easier
-              to do.
-            </p>
-            <p>
-              I bring that mindset to <strong>Bakore Dynamics</strong> and
-              <strong>The Agentic Factory</strong>—building toward a more capable,
-              thoughtful future.
-            </p>
-            <div class="brand-list" aria-label="Organizations">
-              <div class="brand-item">
-                <span>Founder</span>
-                <strong>Bakore Dynamics</strong>
-              </div>
-              <div class="brand-item">
-                <span>Building</span>
-                <strong>The Agentic Factory</strong>
-              </div>
-            </div>
+            <p>I founded Bakore Dynamics to help teams automate repeated work while keeping control over the task, the files an agent reads, and the evidence behind its results.</p>
+            <p>I’m starting with document review. My current focus is learning where reviewers spend the most time and whether giving them source excerpts makes results easier to check.</p>
           </div>
         </div>
       </section>
@@ -666,9 +664,20 @@
         <div class="shell">
           <div class="section-heading">
             <p class="section-label">Selected projects</p>
-            <h2 id="work-title">A few things<br />I've been building.</h2>
+            <h2 id="work-title">Projects you can try or explore.</h2>
           </div>
           <div class="projects">
+            <article class="project-card featured-project">
+              <div>
+                <div class="project-topline">Public prototype · Bakore Dynamics</div>
+                <h3>Shortlist</h3>
+                <p>Approve a review, compare 100 fictional CVs against your criteria, and inspect the source excerpts behind the ranking. Try Java + SQL and Java + Git to see how changing the task changes the results.</p>
+              </div>
+              <div class="actions">
+                <a class="project-link" href="https://bakoredynamics.tech/pilot">Try the live demo</a>
+                <a class="project-link" href="https://bakoredynamics.tech/#proof">See what we tested</a>
+              </div>
+            </article>
             <article class="project-card">
               <div>
                 <div class="project-topline">
@@ -676,7 +685,7 @@
                   <span class="project-icon" aria-hidden="true">⌘</span>
                 </div>
                 <h3>AegisRouter</h3>
-                <p>Explore the project, its code, and latest updates on GitHub.</p>
+                <p>A developer project hosted on GitHub. Browse the repository for its current work.</p>
               </div>
               <a
                 class="project-link"
@@ -684,7 +693,7 @@
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                View on GitHub <span aria-hidden="true">↗</span>
+                View on GitHub
               </a>
             </article>
             <article class="project-card">
@@ -695,8 +704,7 @@
                 </div>
                 <h3>DWSTS</h3>
                 <p>
-                  A department-wise student platform for managing students, faculty,
-                  courses, and departments.
+                  A web app that brings student, faculty, course, and department records into one place.
                 </p>
               </div>
               <a
@@ -705,7 +713,7 @@
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                View on GitHub <span aria-hidden="true">↗</span>
+                View on GitHub
               </a>
             </article>
           </div>
@@ -716,20 +724,15 @@
         <div class="contact">
           <div>
             <p class="section-label">Have an idea?</p>
-            <h2 id="contact-title">Let's build something meaningful.</h2>
+            <h2 id="contact-title">Get in touch.</h2>
             <p class="contact-copy">
-              I'm always interested in ambitious ideas and thoughtful conversations.
-              Find me on GitHub and let's start there.
+              Building agent workflows or interested in trying Shortlist with your team? Email Bakore Dynamics. You can also find my projects on GitHub.
             </p>
           </div>
-          <a
-            class="button button-primary"
-            href="https://github.com/amanbabca2024"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Connect on GitHub <span class="arrow" aria-hidden="true">↗</span>
-          </a>
+          <div class="actions">
+            <a class="button button-primary" href="mailto:hello@bakoredynamics.tech">Email Bakore Dynamics</a>
+            <a class="button button-secondary" href="https://github.com/amanbabca2024">GitHub</a>
+          </div>
         </div>
       </section>
     </main>
@@ -742,7 +745,7 @@
         target="_blank"
         rel="noopener noreferrer"
       >
-        GitHub <span aria-hidden="true">↗</span>
+        GitHub
       </a>
     </footer>
   </body>
