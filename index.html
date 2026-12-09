@@ -7,6 +7,11 @@
       name="description"
       content="Aman Bakore founded Bakore Dynamics and is building The Agentic Factory. Try Shortlist or explore his software projects."
     />
+    <link rel="canonical" href="https://amanbakore.me/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://amanbakore.me/" />
+    <meta property="og:title" content="Aman Bakore | Founder of Bakore Dynamics" />
+    <meta property="og:description" content="Explore The Agentic Factory, try the Shortlist prototype, and get in touch with Aman." />
     <meta name="theme-color" content="#10110f" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <title>Aman Bakore — Founder &amp; Builder</title>
@@ -606,9 +611,65 @@
         .nav-links { gap: 0.55rem; }
         .nav-links .nav-contact { padding-inline: 0.5rem; }
       }
+      .factory-panel {
+        min-width: 0;
+        padding: clamp(1.3rem, 3vw, 2rem);
+        border: 1px solid #384133;
+        border-radius: 24px;
+        background: linear-gradient(145deg, #20271c, #131710 75%);
+      }
+      .factory-panel .section-label { margin: 0; color: #afd37b; }
+      .factory-panel h2 { margin: .45rem 0 .4rem; font-size: clamp(1.65rem, 3vw, 2.4rem); line-height: 1.1; letter-spacing: -.05em; }
+      .factory-model { position: relative; min-width: 0; margin: 0; padding: 0; border: 0; }
+      .factory-model legend { padding: 0; color: #b9c4ae; font-size: .9rem; }
+      .factory-model input, .skip-link:not(:focus) { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+      .model-view { display: grid; height: 155px; place-items: center; perspective: 650px; }
+      .sheets {
+        position: relative; width: 108px; height: 96px; transform-style: preserve-3d;
+        transform: rotateX(55deg) rotateZ(-34deg);
+      }
+      .sheet {
+        position: absolute; inset: 0; padding: 13px; border: 1px solid #879e70; border-radius: 7px;
+        background: #354330; box-shadow: 4px 5px 0 #11190e; backface-visibility: hidden;
+      }
+      .sheet i, .sheet b { display: block; background: currentColor; }
+      .sheet i { width: 16px; height: 16px; border-radius: 3px; margin-bottom: 10px; }
+      .sheet b { width: 70%; height: 4px; margin-bottom: 6px; opacity: .7; }
+      .sheet b:last-child { width: 45%; }
+      .sheet-brief { transform: translateZ(28px); color: #9cae8c; }
+      .sheet-approval { transform: translateZ(0); color: #9cae8c; }
+      .sheet-evidence { transform: translateZ(-28px); color: #9cae8c; }
+      #stage-brief:checked ~ .model-view .sheet-brief,
+      #stage-approval:checked ~ .model-view .sheet-approval,
+      #stage-evidence:checked ~ .model-view .sheet-evidence { background: #c5f36b; color: #314323; }
+      #stage-approval:checked ~ .model-view .sheet-brief { transform: translate3d(46px,-20px,43px); }
+      #stage-evidence:checked ~ .model-view .sheet-brief { transform: translate3d(64px,-29px,46px); }
+      #stage-evidence:checked ~ .model-view .sheet-approval { transform: translate3d(36px,-14px,8px); }
+      .stage-choices { display: grid; grid-template-columns: repeat(3, 1fr); padding: 3px; background: #10140e; border: 1px solid #45513c; border-radius: 12px; }
+      .stage-choices label { display: grid; min-height: 44px; place-items: center; border-radius: 8px; cursor: pointer; color: #c1c9b9; font-size: .875rem; }
+      #stage-brief:checked ~ .stage-choices [for="stage-brief"],
+      #stage-approval:checked ~ .stage-choices [for="stage-approval"],
+      #stage-evidence:checked ~ .stage-choices [for="stage-evidence"] { background: #344429; color: #dafaac; font-weight: 650; }
+      .factory-model:focus-within .stage-choices { outline: 2px solid var(--accent); outline-offset: 3px; }
+      .stage-caption { min-height: 4.4em; margin-top: .8rem; }
+      .stage-caption p { display: none; margin: 0; color: #c6cdbf; font-size: .98rem; }
+      #stage-brief:checked ~ .stage-caption .brief-copy,
+      #stage-approval:checked ~ .stage-caption .approval-copy,
+      #stage-evidence:checked ~ .stage-caption .evidence-copy { display: block; }
+      .skip-link:focus { position: fixed; z-index: 9; top: .5rem; left: .5rem; padding: .6rem 1rem; background: var(--accent); color: var(--accent-ink); }
+      .email-link { max-width: 100%; overflow-wrap: anywhere; }
+      @media (prefers-reduced-motion: no-preference) {
+        .sheet { transition: transform .5s ease, background-color .35s, color .35s; }
+        .sheets { animation: assemble .9s ease-out; }
+        @keyframes assemble {
+          from { transform: rotateX(40deg) rotateZ(-17deg) translateY(8px); }
+          to { transform: rotateX(55deg) rotateZ(-34deg); }
+        }
+      }
     </style>
   </head>
   <body>
+    <a class="skip-link" href="#main">Skip to content</a>
     <header class="site-header">
       <nav class="nav shell" aria-label="Main navigation">
         <a class="wordmark" href="#home" aria-label="Aman Bakore, home">
@@ -623,7 +684,7 @@
       </nav>
     </header>
 
-    <main>
+    <main id="main" tabindex="-1">
       <section class="hero shell" id="home" aria-labelledby="hero-title">
         <div>
           <p class="eyebrow">Founder of Bakore Dynamics</p>
@@ -635,15 +696,36 @@
           </p>
           <div class="actions">
             <a class="button button-primary" href="https://bakoredynamics.tech/pilot">Try Shortlist</a>
-            <a class="button button-secondary" href="#work">Explore my projects</a>
+            <a class="button button-secondary" href="https://bakoredynamics.tech/">Bakore Dynamics website</a>
           </div>
         </div>
 
-        <aside class="focus-card" aria-label="Current focus">
-          <p class="card-kicker">What I’m building now</p>
-          <h2>The Agentic Factory</h2>
-          <p>The goal is to let a team describe a repeated task, review the agent’s plan, and trace each result back to the source.</p>
-          <a class="project-link" href="https://bakoredynamics.tech/">Visit Bakore Dynamics</a>
+        <aside class="factory-panel" aria-labelledby="factory-title">
+          <p class="section-label">Inside Bakore Dynamics</p>
+          <h2 id="factory-title">The Agentic Factory</h2>
+          <fieldset class="factory-model">
+            <legend>Explore the planned workflow</legend>
+            <input id="stage-brief" type="radio" name="factory-stage" checked>
+            <input id="stage-approval" type="radio" name="factory-stage">
+            <input id="stage-evidence" type="radio" name="factory-stage">
+            <div class="model-view" aria-hidden="true">
+              <div class="sheets">
+                <div class="sheet sheet-evidence"><i></i><b></b><b></b></div>
+                <div class="sheet sheet-approval"><i></i><b></b><b></b></div>
+                <div class="sheet sheet-brief"><i></i><b></b><b></b></div>
+              </div>
+            </div>
+            <div class="stage-choices">
+              <label for="stage-brief">Brief</label>
+              <label for="stage-approval">Approval</label>
+              <label for="stage-evidence">Evidence</label>
+            </div>
+            <div class="stage-caption" aria-live="polite">
+              <p class="brief-copy">Describe the job and choose the files the agent can read.</p>
+              <p class="approval-copy">Review the specialist’s proposed task and permissions before the work starts.</p>
+              <p class="evidence-copy">Open the source excerpts that explain why a result matched your criteria.</p>
+            </div>
+          </fieldset>
         </aside>
       </section>
 
@@ -651,10 +733,10 @@
         <div class="shell">
           <div class="section-heading">
             <p class="section-label">About</p>
-            <h2 id="about-title">From business workflows to specialized agents.</h2>
+            <h2 id="about-title">Why I started Bakore Dynamics</h2>
           </div>
           <div class="about-copy">
-            <p>I founded Bakore Dynamics to help teams automate repeated work while keeping control over the task, the files an agent reads, and the evidence behind its results.</p>
+            <p>I’m a BCA student and the founder of Bakore Dynamics. I’ve built a department records app. At Bakore Dynamics, I’m working on a different question: how much of a team’s routine work can software handle while people stay in control?</p>
             <p>I’m starting with document review. My current focus is learning where reviewers spend the most time and whether giving them source excerpts makes results easier to check.</p>
           </div>
         </div>
@@ -681,30 +763,12 @@
             <article class="project-card">
               <div>
                 <div class="project-topline">
-                  <span>Project · GitHub</span>
-                  <span class="project-icon" aria-hidden="true">⌘</span>
-                </div>
-                <h3>AegisRouter</h3>
-                <p>A developer project hosted on GitHub. Browse the repository for its current work.</p>
-              </div>
-              <a
-                class="project-link"
-                href="https://github.com/amanbabca2024/aegisrouter"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                View on GitHub
-              </a>
-            </article>
-            <article class="project-card">
-              <div>
-                <div class="project-topline">
                   <span>Web application · GitHub</span>
                   <span class="project-icon" aria-hidden="true">✳</span>
                 </div>
-                <h3>DWSTS</h3>
+                <h3>Department records</h3>
                 <p>
-                  A web app that brings student, faculty, course, and department records into one place.
+                  DWSTS gives department staff one place to manage students, faculty, and courses.
                 </p>
               </div>
               <a
@@ -716,6 +780,25 @@
                 View on GitHub
               </a>
             </article>
+            <article class="project-card">
+              <div>
+                <div class="project-topline">
+                  <span>Project · GitHub</span>
+                  <span class="project-icon" aria-hidden="true">⌘</span>
+                </div>
+                <h3>AegisRouter</h3>
+                <p>An early project repository. Follow its commit history on GitHub.</p>
+              </div>
+              <a
+                class="project-link"
+                href="https://github.com/amanbabca2024/aegisrouter"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                View on GitHub
+              </a>
+            </article>
+
           </div>
         </div>
       </section>
@@ -726,11 +809,11 @@
             <p class="section-label">Have an idea?</p>
             <h2 id="contact-title">Get in touch.</h2>
             <p class="contact-copy">
-              Building agent workflows or interested in trying Shortlist with your team? Email Bakore Dynamics. You can also find my projects on GitHub.
+              Have feedback on one of my projects or an idea to build together? Email me directly.
             </p>
           </div>
           <div class="actions">
-            <a class="button button-primary" href="mailto:hello@bakoredynamics.tech">Email Bakore Dynamics</a>
+            <a class="button button-primary email-link" href="mailto:amanbakore00@gmail.com">amanbakore00@gmail.com</a>
             <a class="button button-secondary" href="https://github.com/amanbabca2024">GitHub</a>
           </div>
         </div>
@@ -738,7 +821,7 @@
     </main>
 
     <footer class="site-footer shell">
-      <span>© 2026 Aman Bakore. Built with intention.</span>
+      <span>© 2026 Aman Bakore</span>
       <a
         class="footer-link"
         href="https://github.com/amanbabca2024"
