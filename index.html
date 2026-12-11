@@ -721,6 +721,23 @@
       @media(prefers-reduced-motion:reduce) {
         *,*::before,*::after { animation:none !important; transition:none !important; }
       }
+      .featured-project .project-link { display: inline-flex; align-items: center; min-height:44px }
+      @media (max-width: 520px) {
+        .hero { padding-block: 2.6rem; gap: 2rem }
+        .hero-copy { margin-top: 1.2rem; line-height:1.55; font-size:1.03rem }
+        .hero .actions { margin-top: 1.55rem; display:grid; grid-template-columns: 1fr 1fr; gap: .6rem }
+        .hero .button { padding: .88rem .35rem; font-size: .88rem; min-height: 48px; text-align: center }
+        .hero > *, .project-card, .model-view { min-width: 0 }
+        .project-card { min-height:0; gap: 1.5rem }
+        .featured-project .actions { gap: 0 1.4rem }
+        .nav-links a { display: inline-flex; align-items: center; min-height: 42px }
+        .factory-panel { padding:1.1rem }
+        .section { padding-block:3.5rem }
+      }
+      @media (max-width: 365px) {
+        .wordmark .monogram { display:none }
+        .hero .actions { grid-template-columns:1fr }
+      }
     </style>
   </head>
   <body>
@@ -745,13 +762,12 @@
           <p class="eyebrow">Founder of Bakore Dynamics</p>
           <h1 id="hero-title">Aman<br /><span>Bakore.</span></h1>
           <p class="hero-copy">
-            I’m building <strong>The Agentic Factory</strong>, a platform for creating AI agents
-            that teams can approve and whose results they can check. Our first working prototype
-            helps reviewers compare CVs against their criteria.
+            I’m building <strong>The Agentic Factory</strong> to automate repetitive work.
+            Our first tool, <strong>Shortlist</strong>, compares CVs against your criteria and shows the evidence behind each score.
           </p>
           <div class="actions">
-            <a class="button button-primary" href="https://bakoredynamics.tech/pilot">Try Shortlist</a>
-            <a class="button button-secondary" href="https://bakoredynamics.tech/">Bakore Dynamics website</a>
+            <a class="button button-primary" href="https://bakoredynamics.tech/pilot/local">Open Shortlist</a>
+            <a class="button button-secondary" href="https://bakoredynamics.tech/">Bakore Dynamics</a>
           </div>
         </div>
 
@@ -806,13 +822,13 @@
           <div class="projects">
             <article class="project-card featured-project">
               <div>
-                <div class="project-topline">Public prototype · Bakore Dynamics</div>
+                <div class="project-topline">Live pilot · Bakore Dynamics</div>
                 <h3>Shortlist</h3>
-                <p>Approve a review, compare 100 fictional CVs against your criteria, and inspect the source excerpts behind the ranking. Try Java + SQL and Java + Git to see how changing the task changes the results.</p>
+                <p>Set the skills that matter, compare CVs and read the source lines behind a match. Use the 100 fictional CVs to explore the demo, or review your own files in your browser.</p>
               </div>
               <div class="actions">
-                <a class="project-link" href="https://bakoredynamics.tech/pilot">Try the live demo</a>
-                <a class="project-link" href="https://bakoredynamics.tech/#proof">See what we tested</a>
+                <a class="project-link" href="https://bakoredynamics.tech/pilot/local">Open Shortlist ↗</a>
+                <a class="project-link" href="https://bakoredynamics.tech/pilot">Try 100 sample CVs</a>
               </div>
             </article>
             <article class="project-card">
