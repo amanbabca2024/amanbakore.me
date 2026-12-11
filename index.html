@@ -738,6 +738,31 @@
         .wordmark .monogram { display:none }
         .hero .actions { grid-template-columns:1fr }
       }
+      body, .site-header { background: #091b25 }
+      .hero::before, .hero::after, .eyebrow::before, .factory-panel::before, .factory-panel::after { display:none }
+      .nav-contact, .nav-links .nav-contact, .button, .monogram, .stage-choices, .stage-choices label { border-radius:5px }
+      .hero h1 { font-family:Georgia,serif; font-weight:400; letter-spacing:-.055em; line-height:.97 }
+      .hero h1 span { color:inherit }
+      .hero-copy { line-height:1.6; max-width:42ch }
+      .eyebrow, .section-label, .project-topline { text-transform:none; letter-spacing:.01em; font-size:.9rem }
+      .factory-panel { background:#102936; border:1px solid #304955; border-radius:10px; box-shadow:none }
+      .factory-panel h2 { font-weight:550; letter-spacing:-.04em }
+      .project-card, .featured-project, .contact { border-radius:8px; background:transparent; box-shadow:none }
+      .featured-project { background:#102936 }
+      .project-card:hover, .project-card:focus-within, .button:hover { transform:none; box-shadow:none }
+      .hero > div, .hero .factory-panel, .is-revealing, .section-heading.is-revealing::after { animation:none }
+      .section-heading::after { transform:none }
+      .section-heading h2, .contact h2 { font-family:Georgia,serif; font-weight:400; letter-spacing:-.04em }
+      .model-view { overflow:hidden }
+      .stage-caption { min-height:3.3em }
+      @media (min-width:761px) { .hero { min-height:0; padding-block:clamp(4rem,7vw,6.6rem) } }
+      @media (max-width:520px) {
+        .hero h1 { font-size:clamp(3.6rem,17vw,5rem); margin-bottom:1rem }
+        .eyebrow { margin-bottom:1.2rem }
+        .hero-copy { margin-bottom:1.45rem }
+        .stage-choices label { font-size:.8rem }
+        .hero .button { min-width:0 }
+      }
     </style>
   </head>
   <body>
@@ -772,10 +797,10 @@
         </div>
 
         <aside class="factory-panel" aria-labelledby="factory-title">
-          <p class="section-label">Inside Bakore Dynamics</p>
+          <p class="section-label">Current work</p>
           <h2 id="factory-title">The Agentic Factory</h2>
           <fieldset class="factory-model">
-            <legend>Explore the planned workflow</legend>
+            <legend>How a document review works</legend>
             <input id="stage-brief" type="radio" name="factory-stage" checked>
             <input id="stage-approval" type="radio" name="factory-stage">
             <input id="stage-evidence" type="radio" name="factory-stage">
@@ -792,8 +817,8 @@
               <label for="stage-evidence">Evidence</label>
             </div>
             <div class="stage-caption" aria-live="polite">
-              <p class="brief-copy">Describe the job and choose the files the agent can read.</p>
-              <p class="approval-copy">Review the specialist’s proposed task and permissions before the work starts.</p>
+              <p class="brief-copy">Choose the files and define what counts as evidence.</p>
+              <p class="approval-copy">Confirm the criteria and weights before the review starts.</p>
               <p class="evidence-copy">Open the source excerpts that explain why a result matched your criteria.</p>
             </div>
           </fieldset>
@@ -807,8 +832,8 @@
             <h2 id="about-title">Why I started Bakore Dynamics</h2>
           </div>
           <div class="about-copy">
-            <p>I’m a BCA student and the founder of Bakore Dynamics. I’ve built a department records app. At Bakore Dynamics, I’m working on a different question: how much of a team’s routine work can software handle while people stay in control?</p>
-            <p>I’m starting with document review. My current focus is learning where reviewers spend the most time and whether giving them source excerpts makes results easier to check.</p>
+            <p>I’m a BCA student and software developer in Madhya Pradesh. My first records app helped me understand how much work goes into keeping a department’s data organised.</p>
+            <p>I started Bakore Dynamics to work on the next step. With Shortlist, I’m exploring how a reviewer can check a stack of CVs and trace each match back to a sentence in the original file.</p>
           </div>
         </div>
       </section>
@@ -817,7 +842,7 @@
         <div class="shell">
           <div class="section-heading">
             <p class="section-label">Selected projects</p>
-            <h2 id="work-title">Projects you can try or explore.</h2>
+            <h2 id="work-title">Software I’ve built</h2>
           </div>
           <div class="projects">
             <article class="project-card featured-project">
@@ -835,7 +860,7 @@
               <div>
                 <div class="project-topline">
                   <span>Web application · GitHub</span>
-                  <span class="project-icon" aria-hidden="true">✳</span>
+                  
                 </div>
                 <h3>Department records</h3>
                 <p>
@@ -855,7 +880,7 @@
               <div>
                 <div class="project-topline">
                   <span>Project · GitHub</span>
-                  <span class="project-icon" aria-hidden="true">⌘</span>
+                  
                 </div>
                 <h3>AegisRouter</h3>
                 <p>An early project repository. Follow its commit history on GitHub.</p>
@@ -878,7 +903,7 @@
         <div class="contact">
           <div>
             <p class="section-label">Have an idea?</p>
-            <h2 id="contact-title">Get in touch.</h2>
+            <h2 id="contact-title">Let’s talk</h2>
             <p class="contact-copy">
               Have feedback on one of my projects or an idea to build together? Email me directly.
             </p>
